@@ -1,19 +1,19 @@
 class Stashbase < Formula
   desc "The official Stashbase CLI"
   homepage "https://stashbase.dev"
-  version "0.31.0"
+  version "0.32.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/stashbase/cli/releases/download/v0.31.0/stashbase-0.31.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a55bcb2e667a96373db76bea13265f808fcec6a75398bcf1fcaabd62aeb44d61"
+      url "https://github.com/stashbase/cli/releases/download/v0.32.0/stashbase-0.32.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4eee9c6cbf2bcb05fd4df80a7d169a81e3a9b93665a624a38fc2a467c5694afa"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/stashbase/cli/releases/download/v0.31.0/stashbase-0.31.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1b7c49198b7571b788cecc3ce9681b698ec95bd038304f21c1b4ac7a44450745"
+      url "https://github.com/stashbase/cli/releases/download/v0.32.0/stashbase-0.32.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c9a5266b37ed173ea9f39c6c428742f9a11c83fffd90d0eac95fe710d7341719"
     end
   end
 
